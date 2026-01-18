@@ -7,7 +7,7 @@ Curated Claude Code plugins for skills, workflows, and productivity tools.
 Add this marketplace to Claude Code:
 
 ```bash
-/plugin marketplace add obra/superpowers-marketplace
+/plugin marketplace add obra/orbty-eazy-marketplace
 ```
 
 ## Available Plugins
@@ -20,7 +20,7 @@ Add this marketplace to Claude Code:
 
 **Install:**
 ```bash
-/plugin install superpowers@superpowers-marketplace
+/plugin install orbty-eazy@orbty-eazy-marketplace
 ```
 
 **What you get:**
@@ -29,7 +29,7 @@ Add this marketplace to Claude Code:
 - Skills-search tool for discovery
 - SessionStart context injection
 
-**Repository:** https://github.com/obra/superpowers
+**Repository:** https://github.com/obra/orbty-eazy
 
 ---
 
@@ -41,7 +41,7 @@ Add this marketplace to Claude Code:
 
 **Install:**
 ```bash
-/plugin install elements-of-style@superpowers-marketplace
+/plugin install elements-of-style@orbty-eazy-marketplace
 ```
 
 **What you get:**
@@ -62,7 +62,7 @@ Add this marketplace to Claude Code:
 
 **Install:**
 ```bash
-/plugin install superpowers-developing-for-claude-code@superpowers-marketplace
+/plugin install orbty-eazy-developing-for-claude-code@orbty-eazy-marketplace
 ```
 
 **What you get:**
@@ -71,14 +71,14 @@ Add this marketplace to Claude Code:
 - Self-update mechanism for documentation
 - Complete reference for plugin development, skills, MCP servers, and extensions
 
-**Repository:** https://github.com/obra/superpowers-developing-for-claude-code
+**Repository:** https://github.com/obra/orbty-eazy-developing-for-claude-code
 
 ---
 
 ## Marketplace Structure
 
 ```
-superpowers-marketplace/
+orbty-eazy-marketplace/
 ├── .claude-plugin/
 │   └── marketplace.json       # Plugin catalog
 └── README.md                  # This file
@@ -86,8 +86,8 @@ superpowers-marketplace/
 
 ## Support
 
-- **Issues**: https://github.com/obra/superpowers-marketplace/issues
-- **Core Plugin**: https://github.com/obra/superpowers
+- **Issues**: https://github.com/obra/orbty-eazy-marketplace/issues
+- **Core Plugin**: https://github.com/obra/orbty-eazy
 
 ## License
 

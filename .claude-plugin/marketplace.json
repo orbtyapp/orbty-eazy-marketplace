@@ -1,5 +1,5 @@
 {
-  "name": "superpowers-marketplace",
+  "name": "orbty-eazy-marketplace",
   "owner": {
     "name": "Jesse Vincent",
     "email": "jesse@fsck.com"
@@ -10,20 +10,20 @@
   },
   "plugins": [
     {
-      "name": "superpowers",
+      "name": "orbty-eazy",
       "source": {
         "source": "url",
-        "url": "https://github.com/obra/superpowers.git"
+        "url": "https://github.com/acardozzo/orbty-eazy.git"
       },
       "description": "Core skills library: TDD, debugging, collaboration patterns, and proven techniques",
       "version": "4.0.3",
       "strict": true
     },
     {
-      "name": "superpowers-chrome",
+      "name": "orbty-eazy-chrome",
       "source": {
         "source": "url",
-        "url": "https://github.com/obra/superpowers-chrome.git"
+        "url": "https://github.com/obra/orbty-eazy-chrome.git"
       },
       "description": "BETA: VERY LIGHTLY TESTED - Direct Chrome DevTools Protocol access via 'browsing' skill. Skill mode (17 CLI commands) + MCP mode (single use_browser tool). Zero dependencies, auto-starts Chrome.",
       "version": "1.6.2",
@@ -50,20 +50,20 @@
       "strict": true
     },
     {
-      "name": "superpowers-lab",
+      "name": "orbty-eazy-lab",
       "source": {
         "source": "url",
-        "url": "https://github.com/obra/superpowers-lab.git"
+        "url": "https://github.com/obra/orbty-eazy-lab.git"
       },
       "description": "Experimental skills for Superpowers: Control interactive CLI tools (vim, menuconfig, REPLs, git rebase -i) through tmux automation",
       "version": "0.1.0",
       "strict": true
     },
     {
-      "name": "superpowers-developing-for-claude-code",
+      "name": "orbty-eazy-developing-for-claude-code",
       "source": {
         "source": "url",
-        "url": "https://github.com/obra/superpowers-developing-for-claude-code.git"
+        "url": "https://github.com/obra/orbty-eazy-developing-for-claude-code.git"
       },
       "description": "Skills and resources for developing Claude Code plugins, skills, MCP servers, and extensions. Includes comprehensive official documentation and self-update mechanism.",
       "version": "0.3.1",
