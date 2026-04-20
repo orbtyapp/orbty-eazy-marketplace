@@ -55,7 +55,7 @@
         "source": "url",
         "url": "https://github.com/obra/orbty-eazy-lab.git"
       },
-      "description": "Experimental skills for Superpowers: Control interactive CLI tools (vim, menuconfig, REPLs, git rebase -i) through tmux automation",
+      "description": "Experimental skills for Orbty-eazy: Control interactive CLI tools (vim, menuconfig, REPLs, git rebase -i) through tmux automation",
       "version": "0.1.0",
       "strict": true
     },

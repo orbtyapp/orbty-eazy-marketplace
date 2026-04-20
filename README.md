@@ -1,4 +1,4 @@
-# Superpowers Marketplace
+# Orbty-eazy Marketplace
 
 Curated Claude Code plugins for skills, workflows, and productivity tools.
 
@@ -12,18 +12,20 @@ Add this marketplace to Claude Code:
 
 ## Available Plugins
 
-### Superpowers (Core)
+### Orbty-eazy (Core)
 
 **Description:** Core skills library with TDD, debugging, collaboration patterns, and proven techniques
 
 **Categories:** Testing, Debugging, Collaboration, Meta
 
 **Install:**
+
 ```bash
 /plugin install orbty-eazy@orbty-eazy-marketplace
 ```
 
 **What you get:**
+
 - 20+ battle-tested skills
 - `/brainstorm`, `/write-plan`, `/execute-plan` commands
 - Skills-search tool for discovery
@@ -40,11 +42,13 @@ Add this marketplace to Claude Code:
 **Categories:** Writing, Documentation, Reference
 
 **Install:**
+
 ```bash
 /plugin install elements-of-style@orbty-eazy-marketplace
 ```
 
 **What you get:**
+
 - `writing-clearly-and-concisely` skill
 - Complete 1918 reference text (~12k tokens)
 - All 18 rules for clear, concise writing
@@ -54,18 +58,20 @@ Add this marketplace to Claude Code:
 
 ---
 
-### Superpowers: Developing for Claude Code
+### Orbty-eazy: Developing for Claude Code
 
 **Description:** Skills and resources for developing Claude Code plugins, skills, MCP servers, and extensions
 
 **Categories:** Development, Documentation, Claude Code, Plugin Development
 
 **Install:**
+
 ```bash
 /plugin install orbty-eazy-developing-for-claude-code@orbty-eazy-marketplace
 ```
 
 **What you get:**
+
 - `working-with-claude-code` skill with 42+ official documentation files
 - `developing-claude-code-plugins` skill for streamlined development workflows
 - Self-update mechanism for documentation
